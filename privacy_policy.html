@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gizlilik Politikası – BilginPusula</title>
+  <meta name="description" content="BilginPusula uygulaması için KVKK uyumlu gizlilik politikası ve kişisel verilerin korunması aydınlatma metni."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary:#2563eb; --primary-dk:#1d4ed8; --accent:#0ea5e9;
+      --bg:#f8fafc; --surface:#ffffff; --border:#e2e8f0;
+      --text:#1e293b; --muted:#64748b; --radius:12px;
+    }
+    body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+    header { background:linear-gradient(135deg,#1e3a8a 0%,#2563eb 50%,#0ea5e9 100%); color:#fff; padding:60px 24px 48px; text-align:center; }
+    .header-icon { font-size:56px; margin-bottom:16px; display:block; }
+    header h1 { font-size:clamp(1.6rem,4vw,2.4rem); font-weight:700; }
+    header p { margin-top:8px; font-size:.95rem; opacity:.85; }
+    .lang-switch { display:flex; justify-content:center; gap:10px; margin-top:24px; }
+    .lang-btn { padding:6px 20px; border-radius:999px; border:2px solid rgba(255,255,255,.5); background:transparent; color:#fff; font-size:.85rem; font-weight:600; cursor:pointer; transition:all .2s; }
+    .lang-btn.active,.lang-btn:hover { background:rgba(255,255,255,.25); border-color:#fff; }
+    main { max-width:860px; margin:40px auto; padding:0 20px 80px; }
+    .meta-badge { display:inline-flex; align-items:center; gap:6px; background:var(--surface); border:1px solid var(--border); border-radius:999px; padding:6px 16px; font-size:.82rem; color:var(--muted); margin-bottom:32px; box-shadow:0 1px 4px rgba(0,0,0,.06); }
+    .meta-badge span { color:var(--primary); font-weight:600; }
+    .section-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:32px 36px; margin-bottom:20px; box-shadow:0 2px 8px rgba(0,0,0,.04); transition:box-shadow .2s; }
+    .section-card:hover { box-shadow:0 6px 20px rgba(0,0,0,.08); }
+    .section-header { display:flex; align-items:center; gap:12px; margin-bottom:18px; }
+    .section-icon { width:40px; height:40px; border-radius:10px; background:linear-gradient(135deg,var(--primary),var(--accent)); display:flex; align-items:center; justify-content:center; font-size:18px; flex-shrink:0; }
+    .section-title { font-size:1.1rem; font-weight:700; color:var(--text); }
+    .section-number { font-size:.75rem; font-weight:600; color:var(--primary); background:#eff6ff; padding:2px 8px; border-radius:4px; }
+    p { margin-bottom:12px; color:#334155; }
+    p:last-child { margin-bottom:0; }
+    ul,ol { padding-left:20px; margin-bottom:12px; color:#334155; }
+    li { margin-bottom:6px; }
+    .data-table { width:100%; border-collapse:collapse; margin-top:12px; font-size:.88rem; }
+    .data-table th { background:#eff6ff; color:var(--primary); font-weight:600; padding:10px 14px; text-align:left; border-bottom:2px solid var(--border); }
+    .data-table td { padding:10px 14px; border-bottom:1px solid var(--border); vertical-align:top; }
+    .data-table tr:last-child td { border-bottom:none; }
+    .data-table tr:hover td { background:#f8fafc; }
+    .highlight-box { background:#eff6ff; border-left:4px solid var(--primary); border-radius:0 8px 8px 0; padding:14px 18px; margin:16px 0; font-size:.9rem; color:#1e40af; }
+    .warning-box { background:#fff7ed; border-left:4px solid #f97316; border-radius:0 8px 8px 0; padding:14px 18px; margin:16px 0; font-size:.9rem; color:#9a3412; }
+    .rights-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:12px; margin-top:14px; }
+    .right-item { background:#f8fafc; border:1px solid var(--border); border-radius:8px; padding:14px; font-size:.87rem; }
+    .right-item strong { display:block; color:var(--primary); margin-bottom:4px; }
+    .contact-card { background:linear-gradient(135deg,#1e3a8a 0%,#2563eb 100%); border-radius:var(--radius); padding:32px 36px; color:#fff; margin-top:32px; }
+    .contact-card h2 { font-size:1.2rem; margin-bottom:16px; }
+    .contact-info { display:flex; flex-direction:column; gap:10px; }
+    .contact-row { display:flex; align-items:center; gap:10px; font-size:.9rem; opacity:.9; }
+    .contact-row a { color:#bfdbfe; text-decoration:none; }
+    .contact-row a:hover { color:#fff; text-decoration:underline; }
+    footer { text-align:center; padding:24px; font-size:.82rem; color:var(--muted); border-top:1px solid var(--border); }
+    [data-lang="en"] { display:none; }
+    @media(max-width:600px){ .section-card{padding:22px 18px;} .data-table{font-size:.8rem;} .data-table th,.data-table td{padding:8px 10px;} }
+  </style>
+</head>
+<body>
+
+<header>
+  <span class="header-icon">🧭</span>
+  <h1>Gizlilik Politikası</h1>
+  <p>BilginPusula – Kişisel Verilerin Korunması Aydınlatma Metni</p>
+  <div class="lang-switch">
+    <button class="lang-btn active" onclick="setLang('tr')">🇹🇷 Türkçe</button>
+    <button class="lang-btn" onclick="setLang('en')">🇬🇧 English</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ══════════ TÜRKÇE ══════════ -->
+  <div data-lang="tr">
+    <div class="meta-badge">📅 Son Güncelleme: <span>10 Temmuz 2025</span> &nbsp;|&nbsp; Versiyon: <span>1.1</span></div>
+
+    <div class="section-card">
+      <div class="section-header"><div class="section-icon">📋</div><div><div class="section-number">MADDE 1</div><div class="section-title">Giriş ve Veri Sorumlusu</div></div></div>
+      <p>Bu Gizlilik Politikası; <strong>BilginPusula</strong> uygulamasını kullanan kişilerin verilerinin, 6698 sayılı <strong>KVKK</strong> ve <strong>GDPR</strong> kapsamında nasıl işlendiğini açıklamaktadır.</p>
+      <div class="highlight-box">
+        <strong>Veri Sorumlusu:</strong> Cihan ÇAKIR<br/>
+        <strong>Uygulama:</strong> BilginPusula (com.pusula58.cbilgin)<br/>
+        <strong>Platform:</strong> Google Play Store<br/>
+        <strong>İletişim:</strong> cbilginpoh@gmail.com
+      </div>
+      <p>Uygulamayı indirerek bu politikayı kabul etmiş sayılırsınız.</p>
+    </div>
+
+    <div class="section-card">
+      <div class="section-header"><div class="section-icon">📊</div><div><div class="section-number">MADDE 2</div><div class="section-title">İşlenen Veriler ve Amaçları</div></div></div>
+      <table class="data-table">
+        <thead><tr><th>Veri Türü</th><th>Kaynak</th><th>Amaç</th><th>Saklama Süresi</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Manyetometre & İvmeölçer</strong></td><td>Cihaz sensörleri</td><td>Pusula yönü hesaplama</td><td>Yalnızca RAM – oturum boyunca</td></tr>
+          <tr><td><strong>Anonim Kullanım İstatistikleri</strong></td><td>Firebase Analytics</td><td>Uygulama geliştirme, hata tespiti</td><td>14 ay (Firebase politikası)</td></tr>
+          <tr><td><strong>Uygulama Yapılandırma</strong></td><td>Firebase Remote Config</td><td>Uzaktan güncelleme yönetimi</td><td>Yapılandırma değişene dek</td></tr>
+          <tr><td><strong>Satın Alma Bilgisi</strong></td><td>Google Play Billing</td><td>Premium üyelik doğrulama</td><td>Google Play tarafından yönetilir</td></tr>
+          <tr><td><strong>Yön Geçmişi</strong></td><td>Room Veritabanı (cihaz içi)</td><td>Kullanıcı geçmişi görüntüleme</td><td>Kullanıcı silinceye kadar</td></tr>
+        </tbody>
+      </table>
+      <div class="warning-box">⚠️ Uygulama; ad, soyad, e-posta, telefon, konum veya kimlik bilgisi <strong>toplamamaktadır</strong>. Sensör verileri sunucularımıza iletilmez.</div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-header"><div class="section-icon">⚖️</div><div><div class="section-number">MADDE 3</div><div class="section-title">Hukuki İşleme Dayanakları (KVKK Madde 5)</div></div></div>
+      <ul>
+        <li><strong>Meşru Menfaat (m.5/2-f):</strong> Firebase Analytics ile anonim kullanım verilerinin işlenmesi.</li>
+        <li><strong>Sözleşmenin İfası (m.5/2-c):</strong> Google Play Billing entegrasyonu ile satın alma işlemi.</li>
+        <li><strong>Kanuni Yükümlülük (m.5/2-ç):</strong> Teknik güvenlik önlemlerinin alınması.</li>
+        <li><strong>Açık Rıza (m.5/1):</strong> GDPR kapsamındaki AB/AEA kullanıcılarından uygulama ilk açılışında alınır.</li>
+      </ul>
+    </div>
+
+    <div class="section-card">
+      <div class="section-header"><div class="section-icon">🌐</div><div><div class="section-number">MADDE 4</div><div class="section-title">Üçüncü Taraf Aktarımları</div></div></div>
+      <table class="data-table">
+        <thead><tr><th>Taraf</th><th>Amaç</th><th>Politika</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Google Firebase</strong></td><td>Analitik, uzak yapılandırma</td><td><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></td></tr>
+          <tr><td><strong>Google Play Billing</strong></td><td>Uygulama içi satın alma</td><td><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></td></tr>
+          <tr><td><strong>Google Play Store</strong></td><td>Dağıtım ve güncelleme</td><td><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:12px;">Verileriniz yurt dışına aktarılabilir. Bu aktarımlar KVKK Madde 9 kapsamındaki güvencelere dayanmaktadır.</p>
+    </div>
+
+    <div class="section-card">
+      <div class="section-header"><div class="section-icon">🛡️</div><div><div class="section-number">MADDE 5</div><div class="section-title">İlgili Kişi Hakları (KVKK Madde 11)</div></div></div>
+      <div class="rights-grid">
+        <div class="right-item"><strong>📌 Bilgi Alma</strong>Verilerinizin işlenip işlenmediğini öğrenme</div>
+        <div class="right-item"><strong>📋 Bilgi Talep</strong>İşleniyorsa buna ilişkin bilgi talep etme</div>
+        <div class="right-item"><strong>🎯 Amaç Sorgulama</strong>İşlenme amacını öğrenme</div>
+        <div class="right-item"><strong>🌍 Aktarım Bilgisi</strong>Aktarılan üçüncü kişileri öğrenme</div>
+        <div class="right-item"><strong>✏️ Düzeltme</strong>Yanlış verilerin düzeltilmesini talep etme</div>
+        <div class="right-item"><strong>🗑️ Silme</strong>Şartlar oluştuğunda silinmesini talep etme</div>
+        <div class="right-item"><strong>❌ İtiraz</strong>Aleyhte otomatik analiz kararlarına itiraz</div>
+        <div class="right-item"><strong>⚖️ Tazminat</strong>Hukuka aykırı işleme nedeniyle tazminat talep etme</div>
+      </div>
+      <div class="highlight-box" style="margin-top:16px;">
+        Haklarınızı kullanmak için <strong>cbilginpoh@gmail.com</strong> adresine yazabilir ya da <a href="https://www.kvkk.gov.tr" target="_blank" style="color:#1d4ed8;"><strong>KVKK Kurumu</strong></a>'na başvurabilirsiniz.
+      </div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-header"><div class="section-icon">👶</div><div><div class="section-number">MADDE 6</div><div class="section-title">Çocukların Gizliliği</div></div></div>
+      <p>BilginPusula <strong>13 yaş altı</strong> bireylere yönelik değildir. Bilerek çocuklara ait veri toplanmaz. Böyle bir durum tespit edilirse ilgili veriler derhal silinir.</p>
+    </div>
+
+    <div class="section-card">
+      <div class="section-header"><div class="section-icon">🔒</div><div><div class="section-number">MADDE 7</div><div class="section-title">Veri Güvenliği</div></div></div>
+      <ul>
+        <li>Firebase iletişimleri <strong>TLS/SSL şifreleme</strong> ile korunmaktadır.</li>
+        <li>Cihaz içi veriler (Room DB) Android Keystore ile güvence altındadır.</li>
+        <li>Sunucuya kullanıcı kimliği gönderilmemektedir.</li>
+        <li>Firebase güvenlik kuralları ile yetkisiz erişim engellenmektedir.</li>
+      </ul>
+    </div>
+
+    <div class="section-card">
+      <div class="section-header"><div class="section-icon">🔄</div><div><div class="section-number">MADDE 8</div><div class="section-title">Politika Değişiklikleri</div></div></div>
+      <p>Bu politika güncellenebilir. Değişiklikler bu sayfada yayımlanır, önemli değişiklikler uygulama içi bildirimle duyurulur.</p>
+    </div>
+
+    <div class="contact-card">
+      <h2>📬 İletişim ve KVKK Başvurusu</h2>
+      <div class="contact-info">
+        <div class="contact-row">📧 <a href="mailto:cbilginpoh@gmail.com">cbilginpoh@gmail.com</a></div>
+        <div class="contact-row">👤 Veri Sorumlusu: Cihan ÇAKIR</div>
+        <div class="contact-row">📱 Uygulama: BilginPusula v1.1</div>
+        <div class="contact-row">⚖️ <a href="https://www.kvkk.gov.tr" target="_blank">Kişisel Verileri Koruma Kurumu</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════ ENGLISH ══════════ -->
+  <div data-lang="en">
+    <div class="meta-badge">📅 Last Updated: <span>July 10, 2025</span> &nbsp;|&nbsp; Version: <span>1.1</span></div>
+
+    <div class="section-card">
+      <div class="section-header"><div class="section-icon">📋</div><div><div class="section-number">SECTION 1</div><div class="section-title">Introduction & Data Controller</div></div></div>
+      <p>This Privacy Policy explains how <strong>BilginPusula</strong> handles your data in compliance with <strong>GDPR</strong> and Turkish <strong>KVKK (Law No. 6698)</strong>.</p>
+      <div class="highlight-box">
+        <strong>Data Controller:</strong> Cihan ÇAKIR<br/>
+        <strong>App:</strong> BilginPusula (com.pusula58.cbilgin)<br/>
+        <strong>Platform:</strong> Google Play Store<br/>
+        <strong>Contact:</strong> cbilginpoh@gmail.com
+      </div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-header"><div class="section-icon">📊</div><div><div class="section-number">SECTION 2</div><div class="section-title">Data We Collect</div></div></div>
+      <table class="data-table">
+        <thead><tr><th>Data Type</th><th>Source</th><th>Purpose</th><th>Retention</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Sensor Data</strong></td><td>Device sensors</td><td>Compass direction</td><td>RAM only, per session</td></tr>
+          <tr><td><strong>Anonymous Analytics</strong></td><td>Firebase Analytics</td><td>App improvement</td><td>14 months (Firebase)</td></tr>
+          <tr><td><strong>Remote Config</strong></td><td>Firebase</td><td>App configuration</td><td>Until config update</td></tr>
+          <tr><td><strong>Purchase Info</strong></td><td>Google Play Billing</td><td>Premium verification</td><td>Managed by Google Play</td></tr>
+          <tr><td><strong>History (local)</strong></td><td>Room DB (on-device)</td><td>User history</td><td>Until user deletes</td></tr>
+        </tbody>
+      </table>
+      <div class="warning-box">⚠️ We do <strong>NOT</strong> collect names, emails, phone numbers, precise location or any personal identifiers.</div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-header"><div class="section-icon">🛡️</div><div><div class="section-number">SECTION 3</div><div class="section-title">Your Rights (GDPR Article 15–22)</div></div></div>
+      <ul>
+        <li><strong>Right to Access</strong> – Request a copy of your data</li>
+        <li><strong>Right to Rectification</strong> – Correct inaccurate data</li>
+        <li><strong>Right to Erasure</strong> – "Right to be forgotten"</li>
+        <li><strong>Right to Restrict Processing</strong> – Limit how we use your data</li>
+        <li><strong>Right to Data Portability</strong> – Receive data in portable format</li>
+        <li><strong>Right to Object</strong> – Object to processing based on legitimate interests</li>
+      </ul>
+      <div class="highlight-box">To exercise your rights, contact: <strong>cbilginpoh@gmail.com</strong></div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-header"><div class="section-icon">👶</div><div><div class="section-number">SECTION 4</div><div class="section-title">Children's Privacy</div></div></div>
+      <p>BilginPusula is not directed to children under 13. We do not knowingly collect data from children. If discovered, such data will be deleted immediately.</p>
+    </div>
+
+    <div class="section-card">
+      <div class="section-header"><div class="section-icon">🔄</div><div><div class="section-number">SECTION 5</div><div class="section-title">Changes to This Policy</div></div></div>
+      <p>We may update this policy periodically. Changes will be posted on this page. Significant changes will be announced via in-app notification.</p>
+    </div>
+
+    <div class="contact-card">
+      <h2>📬 Contact & Data Requests</h2>
+      <div class="contact-info">
+        <div class="contact-row">📧 <a href="mailto:cbilginpoh@gmail.com">cbilginpoh@gmail.com</a></div>
+        <div class="contact-row">👤 Data Controller: Cihan ÇAKIR</div>
+        <div class="contact-row">📱 App: BilginPusula v1.1</div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>© 2025 BilginPusula – Cihan ÇAKIR &nbsp;|&nbsp; Tüm hakları saklıdır &nbsp;|&nbsp; All rights reserved</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[data-lang]').forEach(el => {
+      el.style.display = el.dataset.lang === lang ? 'block' : 'none';
+    });
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.textContent.includes(lang === 'tr' ? 'Türkçe' : 'English'));
+    });
+  }
+</script>
+</body>
+</html>
